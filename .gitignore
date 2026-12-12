@@ -1,0 +1,11 @@
+# Local and sensitive working files (never upload as research data)
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+secrets/
+private/
+*.pem
+*.key
+.ipynb_checkpoints/

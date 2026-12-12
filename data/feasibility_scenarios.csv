@@ -1,0 +1,16 @@
+scenario,type,capital_AUD,annual_saving_AUD,annual_paid_NWT,contract_price_AUD_per_NWT,additional_NWT_cost_AUD_per_year,annual_NWT_net_AUD,annual_net_cash_AUD,project_discount_rate,years,project_NPV_AUD,project_IRR,note
+A: do nothing,teaching reference,0,0,0,0,0,0,0,0.1,10,0.0,,Reference only. IRR undefined.
+B: savings only,teaching base,1800000,240000,0,0,0,0,240000,0.1,10,-325303.894631,0.056044636452,No NWT contract.
+C: contract at AUD 40,teaching price sensitivity,1800000,240000,1200,40,10000,38000,278000,0.1,10,-91810.344614,0.087990305689,Hypothetical offtake; not an observed bid or issued NWT.
+C: contract at AUD 52.45,teaching price sensitivity,1800000,240000,1200,52.45,10000,52940.0,292940.0,0.1,10,-10.512055,0.099998640547,Hypothetical offtake; not an observed bid or issued NWT.
+C: contract at AUD 52.46,teaching price sensitivity,1800000,240000,1200,52.46,10000,52952.0,292952.0,0.1,10,63.22275,0.100008176098,Hypothetical offtake; not an observed bid or issued NWT.
+C: contract at AUD 60,teaching price sensitivity,1800000,240000,1200,60,10000,62000,302000,0.1,10,55659.265923,0.10715057274,Hypothetical offtake; not an observed bid or issued NWT.
+C: contract at AUD 80,teaching price sensitivity,1800000,240000,1200,80,10000,86000,326000,0.1,10,203128.87646,0.125669434017,Hypothetical offtake; not an observed bid or issued NWT.
+Eligible quantity 70%,sensitivity,1800000,240000,840.0,60,10000,40400.0,280400.0,0.1,10,-77063.38356,0.08993830428,
+Delivery 80% both savings and NWT,sensitivity,1800000,192000.0,960.0,60,10000,47600.0,239600.0,0.1,10,-327761.721473,0.055696129089,
+NWT cost AUD 25000,sensitivity,1800000,240000,1200,60,25000,47000,287000,0.1,10,-36509.240663,0.095257381535,
+Seven year term,sensitivity,1800000,240000,1200,60,10000,62000,302000,0.1,7,-329737.517057,0.041894167455,
+Discount rate 8%,sensitivity,1800000,240000,1200,60,10000,62000,302000,0.08,10,226444.58248,0.10715057274,
+Discount rate 12%,sensitivity,1800000,240000,1200,60,10000,62000,302000,0.12,10,-93632.64542,0.10715057274,
+"Savings down 20%, no NWT",sensitivity,1800000,192000.0,0,0,0,0,192000.0,0.1,10,-620243.115705,0.011909755602,
+"Savings down 20%, NWT at AUD 60",sensitivity,1800000,192000.0,1200,60,10000,62000,254000.0,0.1,10,-239279.955151,0.068071769941,

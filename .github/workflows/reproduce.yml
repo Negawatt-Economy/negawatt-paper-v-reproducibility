@@ -1,0 +1,17 @@
+name: Verify illustrative model
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/reproduce.py
+      - run: |
+          echo 'cb6dd0f0a4abc1c04541782337c987e890be22c5939b7daed7cd27cce424be9a  source_records/feasibility_scenarios.csv' | sha256sum -c -
+          echo '427af84d33855487b6ea46dbb7b70a0de9f5613f05ded5044d8f1976c437214c  source_records/feasibility_summary.json' | sha256sum -c -

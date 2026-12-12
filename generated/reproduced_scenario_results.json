@@ -1,0 +1,92 @@
+[
+  {
+    "scenario": "A: do nothing",
+    "net_cash_AUD": 0.0,
+    "NPV_AUD": 0.0,
+    "IRR": null
+  },
+  {
+    "scenario": "B: savings only",
+    "net_cash_AUD": 240000.0,
+    "NPV_AUD": -325303.89463087637,
+    "IRR": 0.05604463645158882
+  },
+  {
+    "scenario": "C: contract at AUD 40",
+    "net_cash_AUD": 278000.0,
+    "NPV_AUD": -91810.34461409855,
+    "IRR": 0.0879903056894159
+  },
+  {
+    "scenario": "C: contract at AUD 52.45",
+    "net_cash_AUD": 292940.0,
+    "NPV_AUD": -10.512054870603606,
+    "IRR": 0.09999864054695176
+  },
+  {
+    "scenario": "C: contract at AUD 52.46",
+    "net_cash_AUD": 292952.0,
+    "NPV_AUD": 63.22275039786473,
+    "IRR": 0.10000817609835227
+  },
+  {
+    "scenario": "C: contract at AUD 60",
+    "net_cash_AUD": 302000.0,
+    "NPV_AUD": 55659.26592281391,
+    "IRR": 0.10715057274023185
+  },
+  {
+    "scenario": "C: contract at AUD 80",
+    "net_cash_AUD": 326000.0,
+    "NPV_AUD": 203128.87645972637,
+    "IRR": 0.12566943401689756
+  },
+  {
+    "scenario": "Eligible quantity 70%",
+    "net_cash_AUD": 280400.0,
+    "NPV_AUD": -77063.38356040721,
+    "IRR": 0.08993830427960353
+  },
+  {
+    "scenario": "Delivery 80% both savings and NWT",
+    "net_cash_AUD": 239600.0,
+    "NPV_AUD": -327761.72147315834,
+    "IRR": 0.05569612908875973
+  },
+  {
+    "scenario": "NWT cost AUD 25000",
+    "net_cash_AUD": 287000.0,
+    "NPV_AUD": -36509.240662756376,
+    "IRR": 0.09525738153516702
+  },
+  {
+    "scenario": "Seven year term",
+    "net_cash_AUD": 302000.0,
+    "NPV_AUD": -329737.51705673453,
+    "IRR": 0.041894167455039585
+  },
+  {
+    "scenario": "Discount rate 8%",
+    "net_cash_AUD": 302000.0,
+    "NPV_AUD": 226444.58248031628,
+    "IRR": 0.10715057274023185
+  },
+  {
+    "scenario": "Discount rate 12%",
+    "net_cash_AUD": 302000.0,
+    "NPV_AUD": -93632.6454199187,
+    "IRR": 0.10715057274023185
+  },
+  {
+    "scenario": "Savings down 20%, no NWT",
+    "net_cash_AUD": 192000.0,
+    "NPV_AUD": -620243.115704701,
+    "IRR": 0.01190975560231508
+  },
+  {
+    "scenario": "Savings down 20%, NWT at AUD 60",
+    "net_cash_AUD": 254000.0,
+    "NPV_AUD": -239279.95515101077,
+    "IRR": 0.06807176994092803
+  }
+]

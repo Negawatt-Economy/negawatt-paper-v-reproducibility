@@ -1,0 +1,19 @@
+{
+  "status": "Illustrative synthetic assumptions, not measured or verified conservation",
+  "source": "Paper V, Revision 12, Section 7.3 and teaching debt sensitivity",
+  "baseline_kW_per_refrigeration_ton": 0.85,
+  "target_kW_per_refrigeration_ton": 0.55,
+  "equivalent_refrigeration_tons": 1000,
+  "equivalent_full_load_hours_per_year": 4000,
+  "initial_capital_AUD": 1800000,
+  "annual_electricity_expenditure_reduction_AUD": 270000,
+  "annual_maintenance_and_savings_verification_AUD": 30000,
+  "hypothetical_paid_NWT_per_year": 1200,
+  "illustrative_contract_price_AUD_per_NWT": 60,
+  "additional_NWT_transaction_cost_AUD_per_year": 10000,
+  "project_discount_rate": 0.1,
+  "project_term_years": 10,
+  "debt_illustration_loan_to_capital_ratio": 0.7,
+  "debt_illustration_interest_rate": 0.07,
+  "debt_illustration_term_years": 10
+}

@@ -1,0 +1,16 @@
+scenario,annual_net_cash,discount_rate,years,npv,irr,simple_payback_years,discounted_payback_years,note
+A_do_nothing_incremental,0.0,0.1,10,0.0,,,,Do-nothing incremental capital and incremental NPV are both zero. AUD 1800000 is the capital of Cases B and C, not this row.
+B_savings_only,240000.0,0.1,10,-325303.89,0.056045,7.5,14.5569,Base investment case. Uncontracted NWT price excluded. Discounted payback lies outside the 10 year life and is not a result within the model.
+C_contract_60,302000.0,0.1,10,55659.27,0.107151,5.9603,9.522,Hypothetical offtake. Not an observed price.
+C_price_40,278000.0,0.1,10,-91810.34,0.08799,6.4748,10.9423,
+C_price_52_45,292940.0,0.1,10,-10.51,0.099999,6.1446,10.0001,Rounded description of the zero-NPV price. Does not clear.
+C_price_52_46,292952.0,0.1,10,63.22,0.100008,6.1443,9.9994,Minimum whole cent that clears the 10 per cent project hurdle.
+C_price_80,326000.0,0.1,10,203128.88,0.125669,5.5215,8.4399,
+C_eligible_70pct,280400.0,0.1,10,-77063.38,0.089938,6.4194,10.7841,Operating savings unchanged.
+C_delivery_80pct_both,239600.0,0.1,10,-327761.72,0.055696,7.5125,14.6092,NWT cost held at 10000.
+C_nwt_cost_25000,287000.0,0.1,10,-36509.24,0.095257,6.2718,10.3629,
+C_term_7,302000.0,0.1,7,-329737.52,0.041894,5.9603,9.522,
+C_discount_8pct,302000.0,0.08,10,226444.58,0.107151,5.9603,8.427,
+C_discount_12pct,302000.0,0.12,10,-93632.65,0.107151,5.9603,11.0879,
+B_savings_down_20,192000.0,0.1,10,-620243.12,0.01191,9.375,29.0941,
+C_savings_down_20,254000.0,0.1,10,-239279.96,0.068072,7.0866,12.9422,
