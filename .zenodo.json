@@ -1,0 +1,23 @@
+{
+  "creators": [
+    {
+      "name": "Grier, Nigel"
+    }
+  ],
+  "title": "Paper V: Illustrative Cooling and Financial Reproducibility Materials",
+  "description": "<p>Reproducibility supplement to Nigel Grier's <em>Conservation as Economic Production: Positive Deviance, Distributed Value, the Three Gaps, and the Institutional Foundations of the Negawatt Economy</em> (Paper V). Includes synthetic cooling assumptions, 15 illustrative financial scenarios, preserved numerical source records, reproducible Python calculations, and quality assurance outputs. No primary empirical dataset was generated. The results are hypothetical, and do not establish verified avoided energy use, issuance of Negawatt (NWT) digital assets, observed buyer demand, or a market price.</p><p>The calculation script and verification workflow are licensed under MIT; research data, results, and documentation are licensed under CC BY 4.0. See the individual licence files for scope.</p>",
+  "keywords": [
+    "Negawatt Economy",
+    "energy conservation",
+    "Proof of Conservation",
+    "commercial cooling",
+    "reproducibility",
+    "illustrative financial model",
+    "avoided energy use"
+  ],
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0"
+}

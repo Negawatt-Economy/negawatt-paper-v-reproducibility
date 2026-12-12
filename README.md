@@ -2,7 +2,7 @@
 
 **Author:** Nigel Grier  
 **Manuscript:** *Conservation as Economic Production: Positive Deviance, Distributed Value, the Three Gaps, and the Institutional Foundations of the Negawatt Economy* (Paper V, Revision 12)  
-**Status:** Draft for author review. Not published. No DOI assigned. Licence selection pending.
+**Status:** Private repository, independently checked, with approved open licences. Public Version 1.0.0 release and Zenodo DOI pending.
 
 ## Purpose and scope
 
@@ -51,4 +51,8 @@ The recovered `source_records/feasibility_scenarios.csv` has 15 rows of *rounded
 
 The manuscript supporting material is intended to be released first as a public GitHub repository, then archived at a **tagged release** in Zenodo. **No release and no DOI have been created by this package.** Once the archive is publicly available and checked, replace the placeholder in the manuscript with the assigned Zenodo DOI and release version. The separate formal **Proof of Conservation Protocol** will be published directly to Zenodo, with its own DOI.
 
-No open licence is granted by this draft. An explicit author decision on code and data licensing is required before public release.
+## Licences
+
+The Python calculation code under `scripts/` and the verification workflow under `.github/workflows/` are available under the **MIT Licence** (`LICENSE-CODE.md`). The illustrative input data, original source records, generated numerical results, and written documentation are available under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (`LICENSE-DATA.md`). See `LICENSE.md` for the complete allocation and attribution guidance. These permissions concern the reproducibility materials only, and do not grant rights to independently issue or verify Negawatt (NWT) digital assets, use the Proof of Conservation Protocol as a certification standard, or imply endorsement by the author.
+
+**Version 1.0.0 preparation:** the public release and Zenodo DOI remain pending. See `PUBLICATION_CHECKLIST.md` for the controlled publication sequence.
