@@ -2,7 +2,7 @@
 
 **Author:** Nigel Grier  
 **Manuscript:** *Conservation as Economic Production: Positive Deviance, Distributed Value, the Three Gaps, and the Institutional Foundations of the Negawatt Economy* (Paper V, Revision 12)  
-**Status:** Private repository, independently checked, with approved open licences. Public Version 1.0.0 release and Zenodo DOI pending.
+**Status:** Public repository, independently checked, with approved open licences. Version 1.0.0 was released before Zenodo integration; Version 1.0.1 is a documentation and archival metadata revision. Zenodo DOI pending.
 
 ## Purpose and scope
 
@@ -49,10 +49,10 @@ The recovered `source_records/feasibility_scenarios.csv` has 15 rows of *rounded
 
 ## Publication and citation
 
-The manuscript supporting material is intended to be released first as a public GitHub repository, then archived at a **tagged release** in Zenodo. **No release and no DOI have been created by this package.** Once the archive is publicly available and checked, replace the placeholder in the manuscript with the assigned Zenodo DOI and release version. The separate formal **Proof of Conservation Protocol** will be published directly to Zenodo, with its own DOI.
+Version 1.0.0 was publicly released on GitHub before Zenodo integration. Version 1.0.1 is prepared for automated archival in Zenodo; the original release is retained unchanged. The numerical inputs, calculation code, results, and verification records are unchanged. Once the archive is publicly available and checked, replace the placeholder in the manuscript with the assigned version DOI and release version. The separate formal **Proof of Conservation Protocol** will be published directly to Zenodo, with its own DOI.
 
 ## Licences
 
 The Python calculation code under `scripts/` and the verification workflow under `.github/workflows/` are available under the **MIT Licence** (`LICENSE-CODE.md`). The illustrative input data, original source records, generated numerical results, and written documentation are available under **Creative Commons Attribution 4.0 International (CC BY 4.0)** (`LICENSE-DATA.md`). See `LICENSE.md` for the complete allocation and attribution guidance. These permissions concern the reproducibility materials only, and do not grant rights to independently issue or verify Negawatt (NWT) digital assets, use the Proof of Conservation Protocol as a certification standard, or imply endorsement by the author.
 
-**Version 1.0.0 preparation:** the public release and Zenodo DOI remain pending. See `PUBLICATION_CHECKLIST.md` for the controlled publication sequence.
+**Version 1.0.1 preparation:** publication of the revised GitHub release and Zenodo DOI verification remain pending. See `PUBLICATION_CHECKLIST.md` for the controlled publication sequence.
